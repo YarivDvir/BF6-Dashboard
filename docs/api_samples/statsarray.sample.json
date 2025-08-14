@@ -1,0 +1,29 @@
+{
+  "personaId": "1234567890",
+  "series": [
+    {
+      "date": "2025-07-15",
+      "killDeath": 1.10,
+      "winPercent": 51.2,
+      "accuracy": 17.1,
+      "killsPerMinute": 0.82,
+      "headshots": 7.3
+    },
+    {
+      "date": "2025-07-16",
+      "killDeath": 1.05,
+      "winPercent": 49.8,
+      "accuracy": 16.9,
+      "killsPerMinute": 0.78,
+      "headshots": 7.1
+    },
+    {
+      "date": "2025-07-17",
+      "killDeath": 1.18,
+      "winPercent": 52.0,
+      "accuracy": 17.4,
+      "killsPerMinute": 0.85,
+      "headshots": 7.6
+    }
+  ]
+}

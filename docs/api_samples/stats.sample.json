@@ -1,0 +1,49 @@
+{
+  "personaId": "1234567890",
+  "aggregates": {
+    "killDeath": 1.23,
+    "winPercent": 52.34,
+    "killsPerMinute": 0.89,
+    "scorePerMinute": 350.4,
+    "accuracy": 17.45,
+    "timePlayed": "74 days, 9:29:16",
+    "secondsPlayed": 6427756,
+    "headshots": 7.87
+  },
+  "weapons": [
+    {
+      "name": "M5A3",
+      "kills": 1200,
+      "kpm": 1.2,
+      "accuracy": 18.5,
+      "headshots": 12.3,
+      "timeEquipped": "2 days, 3:45:10"
+    },
+    {
+      "name": "DXR-1",
+      "kills": 420,
+      "kpm": 0.6,
+      "accuracy": 45.1,
+      "headshots": 28.9,
+      "timeEquipped": "16:20:10"
+    }
+  ],
+  "maps": [
+    {
+      "name": "Orbital",
+      "winPercent": 54.2,
+      "matches": 120,
+      "timePlayed": "1 days, 2:00:00"
+    }
+  ],
+  "gamemodes": [
+    {
+      "name": "Conquest",
+      "wins": 300,
+      "losses": 270,
+      "winPercent": 52.6,
+      "objectives": 450,
+      "timePlayed": "5 days, 4:20:00"
+    }
+  ]
+}
